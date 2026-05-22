@@ -1,0 +1,94 @@
+@charset "utf-8";
+/* CSS Document */
+
+
+* { font-size: 100%; font-family: "Myriad Pro"; }
+body { margin: 0 auto; width: 600px; } 
+
+
+form { padding: 25px; text-align: left; margin: 0 auto; width: 150px;}
+fieldset { width: 450px; border: 1px solid #cccccc; padding: 20px; }
+legend { padding: 0 5px; font-size: 1.5em; }
+label { display: block; margin-bottom: 5px; text-transform: uppercase; font-size: .9em; font-weight: bold; color: #333333; margin-left: -25px; }
+input { padding-left: 5px; width: 150px; margin-left: -27px; color: #444444; font-size: .9em; border: 2px #cccccc solid; margin-bottom: 20px;} 
+input:focus { width: 150px; margin-left: -27px; color: #444444; font-size: .9em; border: 2px #FAB066 solid; padding: 5px; font-size: 1em; } 
+
+
+button { margin-top: 25px; padding: 3px; color: #FFFFFF; background-color:#444444; border: 2px solid #111111; -moz-border-radius:7px; -webkit-border-radius:7px; margin-left: -27px; }
+button:active { border: 5px solid #FAB066; }
+
+ol li { list-style-type: none; padding: 5px; width: 150px;}
+
+
+/* Fonts */
+
+h1 { border: 2px solid #111111; font-weight: 100 !important; font-size: 1.6em; text-transform: uppercase; color: #FFFFFF; background-color:#444444; display: inline; padding:5px; 
+	-moz-border-radius:5px;
+	-webkit-border-radius:5px; margin-left: -15px;} 
+
+.tooltip {
+	background-color:#000;
+	border:1px solid #fff;
+	padding:10px 15px;
+	width:200px;
+	display:none;
+	color:#fff;
+	text-align:left;
+	font-size:14px;
+	font-weight: bold;
+
+	/* outline radius for mozilla/firefox only */
+	-moz-border-radius:5px;
+	-webkit-border-radius:5px;
+}
+
+
+/****/
+
+div.rsform {
+	margin-top: -5px;
+	text-align: center;
+	width: 300px;
+	background-color: #eeeeee;
+	-moz-border-radius:15px;
+	-webkit-border-radius:15px;
+	border: 2px #cccccc solid;
+	padding-left: 15px;
+}
+
+.rsbox {
+	margin-top: 40px;
+}
+
+
+
+
+.SI-FILES-STYLIZED label.cabinet
+{
+	margin-top: -10px;
+    width: 250px;
+    height: 130px;
+    background: url("../images/btn-dp.png") 0 0 no-repeat;
+    display: block;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+p.desc { margin-left: 100px; }
+
+.SI-FILES-STYLIZED label.cabinet input.file
+{
+    position: relative;
+    height: 100%;
+    width: auto;
+    opacity: 0;
+    -moz-opacity: 0;
+    filter:progid:DXImageTransform.Microsoft.Alpha(opacity=0);
+}
+
+
+
+
+
+
+
